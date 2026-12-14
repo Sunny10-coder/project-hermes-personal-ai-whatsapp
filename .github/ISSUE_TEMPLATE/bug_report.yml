@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a file or documented command that does not match the repository
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository has no running application. Use this form when a tracked file, documented command, or template is wrong.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: Name the file and what it should say or do.
+      placeholder: README.md should list a run command that exists in the repo.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What you found
+      description: Quote the file or command and what happened when you followed it.
+    validations:
+      required: true
+  - type: input
+    id: ref
+    attributes:
+      label: Commit or branch
+      placeholder: main
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Links, screenshots, or the smallest change that would fix it.
+    validations:
+      required: false

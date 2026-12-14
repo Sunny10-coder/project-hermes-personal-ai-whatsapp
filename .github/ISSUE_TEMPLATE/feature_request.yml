@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a change the repository does not contain yet
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe a change that can be checked in the tree. The repository name does not by itself mean a WhatsApp or AI feature already exists.
+  - type: textarea
+    id: gap
+    attributes:
+      label: What is missing
+      description: Point at a file, or say which file should be added. Keep the request small enough for one pull request.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is needed
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How to tell it is done
+      description: Name the command to run or the file that should exist when the work is finished.
+    validations:
+      required: true
